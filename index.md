@@ -1,8 +1,8 @@
 # A guide to joining my tailscale VPN and MC server
-1. Download tailscale from the official website 
-https://tailscale.com/download
 
+1. Download [tailscale](https://tailscale.com/download) from the official website
 2. Login into the app with the gmail and password.
+
 GMail
 ```
 moon.of.micolash@gmail.com
