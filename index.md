@@ -13,7 +13,7 @@ FastcordiansNightmare
 ```
 if it asks u to select between micolash or hashir447079 select hashir to see my devices. The micolash option won't let you connect.
 
-<img width="584" height="352" alt="image" src="https://github.com/user-attachments/assets/7d0ac433-b0f4-4495-b1cd-80eaad87beb2" />
+<img width="677" height="460" alt="image" src="https://github.com/user-attachments/assets/be0047bd-0500-428d-9757-af00a373a641" />
 
 3. Done (It will auto-connect in the background to let you access my server)
 4. Install Minecraft (version 26.4.0 java)
