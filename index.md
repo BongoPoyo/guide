@@ -12,12 +12,14 @@ Password
 FastcordiansNightmare
 ```
 if it asks u to select between micolash or hashir447079 select hashir to see my devices. The micolash option won't let you connect.
+
 <img width="584" height="352" alt="image" src="https://github.com/user-attachments/assets/7d0ac433-b0f4-4495-b1cd-80eaad87beb2" />
 
 3. Done (It will auto-connect in the background to let you access my server)
 4. Install Minecraft (version 26.4.0 java)
 5. Optionally use voice chat mod https://modrinth.com/plugin/simple-voice-chat
 6. Use this server address :3
+
 <img width="545" height="227" alt="image" src="https://github.com/user-attachments/assets/4cc1105d-5529-4a39-9772-b4e0e02d58ff" />
 
 # RULES
